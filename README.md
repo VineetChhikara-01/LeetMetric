@@ -1,0 +1,2 @@
+# LeetMetric Website using HTML ,CSS and Javascript
+We input the Leetcode ID , and the using the API call , it will provide all the informatioin about the rank , questions solved , how many hard questions solved etc.
